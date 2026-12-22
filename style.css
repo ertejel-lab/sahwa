@@ -1,0 +1,13 @@
+:root{color-scheme:dark}
+*{box-sizing:border-box}
+body{margin:0;background:#0B110F;color:#F1F5F1;font:17px/1.8 "IBM Plex Sans Arabic","Segoe UI",Tahoma,system-ui,sans-serif}
+main{max-width:720px;margin:auto;padding:32px 20px 64px}
+h1{font-size:30px;line-height:1.35;margin:0 0 8px}
+h2{font-size:20px;margin:36px 0 6px;color:#78D6A3}
+p,ul,ol{margin:8px 0}
+ul,ol{padding-inline-start:22px}
+li{margin:6px 0}
+a{color:#78D6A3}
+.muted{color:#9AA99F;font-size:15px}
+nav{display:flex;gap:18px;flex-wrap:wrap;margin-bottom:28px}
+section+section{margin-top:64px;padding-top:40px;border-top:1px solid #223029}
