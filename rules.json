@@ -1,0 +1,131 @@
+{
+  "version": 5,
+  "apps": [
+    {
+      "key": "instagram",
+      "packages": [
+        "com.instagram.android"
+      ],
+      "name_en": "Instagram Reels",
+      "name_ar": "ريلز إنستغرام",
+      "scope": "reels",
+      "ids": [
+        "clips_viewer_view_pager",
+        "clips_viewer_container",
+        "clips_video_container"
+      ],
+      "selected_descs": [
+        "Reels",
+        "ريلز"
+      ],
+      "dm_ids": [
+        "row_thread_composer_edittext",
+        "direct_thread_title",
+        "thread_title",
+        "direct_thread_header"
+      ],
+      "feed_ids": [
+        "video_container"
+      ],
+      "feed_exclude_ids": [
+        "carousel_viewpager",
+        "carousel_media_group",
+        "carousel_video_media_group"
+      ]
+    },
+    {
+      "key": "youtube",
+      "packages": [
+        "com.google.android.youtube"
+      ],
+      "name_en": "YouTube Shorts",
+      "name_ar": "شورتس يوتيوب",
+      "scope": "reels",
+      "ids": [
+        "reel_recycler",
+        "reel_player_page_container",
+        "reel_watch_player"
+      ],
+      "selected_descs": [
+        "Shorts",
+        "شورتس"
+      ]
+    },
+    {
+      "key": "tiktok",
+      "packages": [
+        "com.zhiliaoapp.musically",
+        "com.ss.android.ugc.trill"
+      ],
+      "name_en": "TikTok",
+      "name_ar": "تيك توك",
+      "scope": "app",
+      "ids": [],
+      "selected_descs": []
+    },
+    {
+      "key": "facebook",
+      "packages": [
+        "com.facebook.katana"
+      ],
+      "name_en": "Facebook Reels",
+      "name_ar": "ريلز فيسبوك",
+      "scope": "reels",
+      "ids": [],
+      "selected_descs": [
+        "Reels",
+        "ريلز",
+        "Video",
+        "فيديو"
+      ],
+      "full_descs": [
+        "مقطع ريلز",
+        "Reel"
+      ],
+      "feed_descs": [
+        "ريلز",
+        "Reels",
+        "Reel"
+      ],
+      "feed_desc_prefixes": [
+        "مشاهدة مقطع ريلز",
+        "Watch reel",
+        "View reel",
+        "Watch Reel"
+      ],
+      "feed_video_buttons": [
+        "كتم الصوت",
+        "إلغاء كتم الصوت",
+        "تشغيل الصوت",
+        "إيقاف الصوت",
+        "Mute",
+        "Unmute",
+        "Turn sound on",
+        "Turn sound off",
+        "Sound on",
+        "Sound off"
+      ],
+      "mute_descs": [
+        "كتم الصوت",
+        "إيقاف الصوت",
+        "Mute",
+        "Turn sound off",
+        "Sound on"
+      ]
+    },
+    {
+      "key": "snapchat",
+      "packages": [
+        "com.snapchat.android"
+      ],
+      "name_en": "Snapchat Spotlight",
+      "name_ar": "سبوتلايت سناب",
+      "scope": "reels",
+      "ids": [],
+      "selected_descs": [
+        "Spotlight",
+        "سبوتلايت"
+      ]
+    }
+  ]
+}
